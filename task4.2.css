@@ -1,0 +1,25 @@
+.parent {
+    
+    display: flex; 
+    flex-direction: row; 
+    height: 100vh; 
+}
+
+.first-part, .second-part {
+    flex: 1; 
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    
+    font-size: 2rem;
+    color: white;
+    font-family: sans-serif;
+}
+
+.first-part {
+    background-color: orange;
+}
+
+.second-part {
+    background-color: blue;
+}

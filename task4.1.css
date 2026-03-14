@@ -1,0 +1,31 @@
+.body {
+    font-family: Arial, sans-serif; 
+    line-height: 1.6;
+    padding: 20px;
+}s
+
+h1 {
+    font-size: 2em; 
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.content-container {
+   
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 15px; 
+    position: relative; 
+}
+
+p {
+    margin: 0; }
+
+.fixed-image {
+    position: fixed; 
+    top: 30%; 
+    transform: translateY(-50%); 
+   right: 20px; 
+    width: 200px; 
+    z-index: 10; 
+}
